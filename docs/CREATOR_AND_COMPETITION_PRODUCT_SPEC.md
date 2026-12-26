@@ -43,9 +43,9 @@ Physical gatherings (`venue*` fields) are **optional formats**, never the primar
 
 ### 3.1 Entry points
 - Persistent **Upload** in header (auth-gated).
-- Sidebar / mobile: **استودیوی سازنده** visible to **all authenticated users**.
-- Public channel CTA: “مدیریت کانال” → Studio (owner only).
-- Competition detail CTA: “ساخت و ارسال اثر” → create flow with competition pre-linked.
+- Sidebar / mobile: **Creator Studio** visible to **all authenticated users**.
+- Public channel CTA: "Manage channel" → Studio (owner only).
+- Competition detail CTA: "Create & submit entry" → create flow with competition pre-linked.
 
 ### 3.2 Studio information architecture
 
@@ -152,9 +152,9 @@ Discover (/competitions)
 
 | Moment | Prompt |
 |--------|--------|
-| Empty home | “اولین ویدیوی قرآنی‌ات را منتشر کن” → Studio |
-| After watch | “اثر مشابه بساز” / “در مسابقه مرتبط شرکت کن” |
-| Competition empty entries | “اولین اثر را ارسال کن” |
+| Empty home | "Publish your first Qur’anic video" → Studio |
+| After watch | "Create a similar entry" / "Join the related competition" |
+| Competition empty entries | "Submit the first entry" |
 | Register success | Mini onboarding: channel name → first upload OR join featured competition |
 | Achievements | Unlock badges for first publish / first submission |
 

@@ -68,7 +68,7 @@ Full mapping was verified in code (see prior Task 16 report). Highlights:
 **Mobile bottom tabs:** Home, Explore, Videos, Live, Profile (`MainLayout` `MOBILE_TABS`).
 
 **Inconsistencies:**
-- Header shows **آپلود ویدیو** even for guests (screenshot); upload/creator then show login wall.
+- Header shows **Upload video** even for guests (screenshot); upload/creator then show login wall.
 - Sidebar creator items require `creator+` (`AppSidebar.jsx`), but `/upload` RoleGuard allows `user`.
 - Quran / Khatm / Studio / Achievements / Assistant are secondary (drawer/deep link), conflicting with a Quran-first product story vs video-first chrome.
 - Dual design languages remain in repo (legacy Layout vs MainLayout).
@@ -85,9 +85,9 @@ All sampled routes returned **HTTP 200** at all five viewports. `html[dir=rtl]` 
 |-------|-------------------|
 | `/` | Empty videos + empty channels cards with CTAs |
 | `/explore`, `/talks`, `/collections`, `/community`, `/scholars` | Empty-oriented catalog |
-| `/competitions` | Hero + filters + empty: «مسابقه‌ای در این دسته موجود نیست» |
+| `/competitions` | Hero + filters + empty: "No competition in this category yet" |
 | `/quran` | Surah list loads (114) — strongest non-empty guest surface |
-| `/creator`, `/upload`, `/admin`, `/moderation` | Shared login wall (shield) «وارد حساب کاربری شوید» |
+| `/creator`, `/upload`, `/admin`, `/moderation` | Shared login wall (shield) "Sign in to your account" |
 | `/login`, `/register` | Clear Persian forms; register promises “watch & follow Quranic videos” |
 | `/studio` | Loads Card Studio chrome (guest) |
 | `/live` | Studio/live entry loads |
@@ -135,7 +135,7 @@ All sampled routes returned **HTTP 200** at all five viewports. `html[dir=rtl]` 
 - Models: `Competition`, `CompetitionEntry`, `Vote` with scoring fields and entry statuses.
 - APIs: list/create/entries/vote/results/judge (`server/routes/competitions.js` + `api.competitions`).
 - UI: discovery page, detail with rules, entries, vote, submit modal.
-- Submit modal: **microphone recording** or file upload; defaults `media_type: "audio"`; copy centers on «تلاوت».
+- Submit modal: **microphone recording** or file upload; defaults `media_type: "audio"`; copy centers on "Recitation".
 - Entry cards support audio player and video detection.
 
 ### Gaps vs required content-production competition loop
@@ -178,7 +178,7 @@ Physical venue fields exist on `Competition` (`venue`, city, country) — fine a
 - Cards used heavily on marketing/empty sections.
 - Competition status colors/labels drift from schema.
 - Guest upload CTA over-promises before auth.
-- “برای شما” chip is not true personalization (`DailyRecommendation` unmounted per prior audit).
+- "For You" chip is not true personalization (`DailyRecommendation` unmounted per prior audit).
 
 ---
 

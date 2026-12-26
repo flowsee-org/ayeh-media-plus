@@ -79,7 +79,7 @@ Branch on entry: `main` (ahead of `origin/main` by 1). Large unrelated working t
 | Upload dir consistency | PASS | — | `upload.js` + `transcode.js` + `index.js` all resolve repo-root `/uploads` via `__dirname` (cwd-independent) |
 | Static serve of new upload | PASS | — | File on disk under repo `uploads/`; `GET file_url` 200 |
 | Create video + `media_url` | PASS | — | 201 `pending_review` |
-| Create without media | PASS | — | 400 «عنوان و لینک محتوا الزامی است» |
+| Create without media | PASS | — | 400 "Title and content link are required" |
 | Catalog / platform MP4 | PASS | — | `/uploads/videos/plat-*.mp4` → 200 |
 | Prior orphan user upload | PASS | — | Copied into repo `uploads/`; previously 404 → now 200 |
 | HLS transcode | PARTIAL | P2 | Implemented; depends on ffmpeg; URLs under `/uploads/hls/...` |

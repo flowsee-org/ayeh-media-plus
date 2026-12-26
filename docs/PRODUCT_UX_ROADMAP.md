@@ -92,7 +92,7 @@
 
 | Field | Detail |
 |-------|--------|
-| **Problem** | Competition detail submit modal is microphone / «تلاوت» oriented and defaults `media_type: "audio"`. Spec requires video, short, audio, educational/reflective works as first-class. |
+| **Problem** | Competition detail submit modal is microphone / "Recitation" oriented and defaults `media_type: "audio"`. Spec requires video, short, audio, educational/reflective works as first-class. |
 | **Expected outcome** | Submit flow supports allowed types from competition rules; prefers linking a Studio video asset to an entry when appropriate; mic remains an option for recitation, not the only path. |
 | **Affected** | `src/views/CompetitionDetail.jsx`, upload integration helpers, optionally Creator Studio “Submissions” entry CTA |
 | **Dependencies** | **P0-2**, **P1-1** (create content first, then submit). |
@@ -140,7 +140,7 @@
 
 | Field | Detail |
 |-------|--------|
-| **Problem** | Header shows «آپلود ویدیو» for guests; sidebar creator items require `creator+` while `/upload` RoleGuard allows `user`. Over-promises and inconsistent gates. |
+| **Problem** | Header shows "Upload video" for guests; sidebar creator items require `creator+` while `/upload` RoleGuard allows `user`. Over-promises and inconsistent gates. |
 | **Expected outcome** | Guest: upload CTA → login. Authenticated `user+`: upload + Studio visible. Staff tools stay separate. |
 | **Affected** | `AppHeader.jsx`, `AppSidebar.jsx`, `src/app/(main)/upload/page.jsx`, RoleGuard usages |
 | **Dependencies** | P1-1. |
@@ -210,7 +210,7 @@
 
 | Field | Detail |
 |-------|--------|
-| **Problem** | Self `/profile` is reading/gamification oriented; “برای شما” is not true personalization (`DailyRecommendation` unmounted per audit). |
+| **Problem** | Self `/profile` is reading/gamification oriented; "For You" is not true personalization (`DailyRecommendation` unmounted per audit). |
 | **Expected outcome** | Channel manager in Studio; guest personalization chip either backed by signals or honest login CTA (Aparat pattern). |
 | **Affected** | Profile/channel components, Home chips |
 | **Dependencies** | P1-1. |

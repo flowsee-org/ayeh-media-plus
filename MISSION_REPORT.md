@@ -78,7 +78,7 @@ User, Video, Competition, CompetitionEntry, Vote, Comment, Like, Bookmark, Follo
 
 **src/views/Home.jsx** — Pure video platform:
 - Hero/Featured section (large primary + 3 secondary cards)
-- Category filter chips (همه, تلاوت, تفسیر, مسابقات, محافل)
+- Category filter chips (All, Recitation, Commentary, Competitions, Gatherings)
 - Main video grid with Aparat-style VideoCard
 - Shorts section (8 placeholder shorts)
 - Live section (4 placeholder live streams)
@@ -115,11 +115,11 @@ Features:
 
 | # | Title | Aparat ID | Author | Status |
 |---|-------|-----------|--------|--------|
-| 1 | تلاوت سوره بقره | 6Zv4j | قاری miss Ali | published |
-| 2 | تلاوت سوره رحمن | A6Q2M | قاری عبدالباسط | published |
-| 3 | تلاوت سوره ملک | vz6Gg | قاری سعود الشریم | published |
-| 4 | تلاوت سوره یاسین | Jk2gq | قاری مشاری العفاسی | published |
-| 5 | تفسیر سوره فاتحه | nonexistent | قاری نامش | published |
+| 1 | Recitation of Surah Al-Baqarah | 6Zv4j | Reciter Miss Ali | published |
+| 2 | Recitation of Surah Ar-Rahman | A6Q2M | Reciter Abdul Basit | published |
+| 3 | Recitation of Surah Al-Mulk | vz6Gg | Reciter Saud Al-Shuraim | published |
+| 4 | Recitation of Surah Ya-Sin | Jk2gq | Reciter Mishary Alafasy | published |
+| 5 | Commentary on Surah Al-Fatiha | nonexistent | Reciter (unnamed) | published |
 
 All 5 videos synced to database and accessible via API.
 

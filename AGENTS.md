@@ -1,4 +1,4 @@
-# AGENTS.md — Ayeh Media Plus (آیه پلاس)
+# AGENTS.md — Ayeh Media Plus
 
 ## Quick Start
 ```bash

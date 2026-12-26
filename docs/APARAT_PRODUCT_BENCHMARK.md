@@ -15,9 +15,9 @@
 |--------|--------|-------|
 | Playwright `https://www.aparat.com/` (1440×900) | Verified 200 | RTL homepage with Shorts row, category chips, sidebar |
 | Playwright mobile home (390×844) | Verified 200 | Bottom-oriented discovery; Shorts / Live / Collections prominence |
-| Playwright search `قرآن` | Verified 200 | Results with sort/quality filters; duration + view metadata |
+| Playwright search `Qur'an` | Verified 200 | Results with sort/quality filters; duration + view metadata |
 | Playwright watch `/v/{id}` | Verified 200 | Player + channel follow + like/comment/save/share chrome |
-| Playwright `/upload` | Verified login wall | Redirects to login/register (“ورود یا ثبت‌نام”) |
+| Playwright `/upload` | Verified login wall | Redirects to login/register ("Sign in or register") |
 | Playwright `/login` | Verified 200 | Minimal phone/account continue form |
 | Playwright `/income/` | Verified 200 | Creator monetization thresholds + reporting pitch |
 | LinkedIn redesign article (Mostafa Zargar, Jan 2025) | Verified via WebFetch | Documents IA: personalized tabs, quick access, channel redesign |
@@ -32,7 +32,7 @@
 ### Homepage
 - **RTL shell:** sidebar on the right; header search centered; auth/upload on the left (LTR-mirrored).
 - **Primary nav (sidebar):** Home, Live (with live-count badge), Browse channels; login prompt card for personalization; dark-mode toggle; satellite products (Game, Music, Filimo, Kids, Sport).
-- **Category chips:** “برای شما”, Live, topical verticals (pets, comedy, kids, news, lifestyle, gaming, cooking, film, music…).
+- **Category chips:** "For You", Live, topical verticals (pets, comedy, kids, news, lifestyle, gaming, cooking, film, music…).
 - **Above-the-fold content density:** personalization banner → **Shorts rail** (vertical thumbs + view badges + “play all”) → featured/horizontal rows.
 - **Guest personalization CTA:** explicit “log in for recommendations / followed channels”.
 
@@ -74,7 +74,7 @@ Verified claims only:
 3. **Channel as the creator identity:** profile = channel showcase (videos, popular, about), distinct from account settings.
 4. **Upload always one click away**, but auth-gated; post-login goes straight into publish flow.
 5. **Watch chrome:** Like / Comment / Save / Share / Follow in one predictable cluster.
-6. **Personalized “برای شما”** only after signals exist; guest gets an honest login CTA (Aparat does this).
+6. **Personalized "For You"** only after signals exist; guest gets an honest login CTA (Aparat does this).
 7. **Creator growth ladder:** publish → audience → eligibility → analytics/income reports (Ayeh can map this to recognition/achievements/prizes without ads).
 8. **Responsive swap:** desktop right sidebar → mobile bottom/drawer navigation without losing search.
 9. **RTL craft:** Persian type, mirrored chrome, chips that scroll naturally in RTL.
