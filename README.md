@@ -1,58 +1,57 @@
-# Ayeh Media Plus (آیه پلاس)
+# Ayeh Media Plus
 
-سامانه چندرسانه‌ای تدبّر در قرآن کریم، آموزش، ارتباط با اساتید و مسابقات قرآنی.
+A multimedia platform for reflection on the Holy Qur'an — featuring thematic commentary, connection with scholars, and Qur'anic competitions.
 
-## ویژگی‌ها (Features)
+## Features
 
-- **قرآن کریم و تفسیر موضوعی**: مطالعه مصحف شریف، ترجمه، تفسیر المیزان و نمونه، صوت قاریان برجسته، و تحلیل کلمات.
-- **شبکه اجتماعی و تدبّر**: امکان ارسال پست، یادداشت‌های تدبّری، استوری و گفتگو پیرامون آیات.
-- **پخش زنده اساتید (Live Streaming & WebRTC)**: پخش زنده جلسات تفسیر و پاسخ به شبهات به همراه چت زنده.
-- **دستیار هوش مصنوعی قرآنی (AI Assistant)**: راهنمای هوشمند تدبّر و معرفی آیات متناسب با احوال و دغدغه‌های کاربر.
-- **مسابقات و پویش‌ها**: شرکت در مسابقات تلاوت و ثبت رای.
-- **مجموعه‌های مطالعاتی**: ساخت و اشتراک‌گذاری دسته‌بندی‌های اختصاصی از آیات.
+- **Qur'an & thematic commentary:** read the Mushaf with translation, *Tafsir al-Mizan* and *Nemooneh*, audio recitation by prominent reciters, and word-by-word analysis.
+- **Community & reflection (Tadabbur):** posts, reflection notes, stories, and discussion around verses.
+- **Live sessions (Live Streaming & WebRTC):** live exegesis sessions and answers to questions, with live chat.
+- **Qur'anic AI assistant:** a smart guide for reflection, suggesting verses suited to the user's situation and concerns.
+- **Competitions & campaigns:** join recitation contests and cast votes.
+- **Study collections:** create and share custom categories of verses.
 
-## پیش‌نیازها و نصب (Setup)
+## Setup
 
-1. نصب وابستگی‌ها با pnpm:
+1. Install dependencies with pnpm:
 ```bash
 pnpm install
 ```
 
-2. ایجاد و همگام‌سازی پایگاه‌داده SQLite:
+2. Create and sync the SQLite database:
 ```bash
 pnpm exec prisma db push --schema=server/prisma/schema.prisma
 ```
 
-3. بارگذاری داده‌های اولیه (کاربر مدیر، اساتید، آیات منتخب، موضوعات):
+3. Seed the initial data (admin user, scholars, selected verses, topics):
 ```bash
 pnpm seed
 ```
 
-## اجرای برنامه (Running Locally)
+## Running Locally
 
-برای اجرای هم‌زمان فرانت‌اند (پورت ۵۱۷۳) و بک‌اند (پورت ۵۰۰۰):
+To run the frontend (port 5173) and backend (port 5000) together:
 
 ```bash
 pnpm dev
 ```
 
-- آدرس برنامه در مرورگر: `http://localhost:5173`
-- حساب کاربری پیش‌فرض مدیر:
-  - ایمیل: `admin@ayeh.media`
-  - رمز عبور: `admin123`
-- حساب کاربری پیش‌فرض استاد:
-  - ایمیل: `shomali@ayeh.media`
-  - رمز عبور: `scholar123`
+- App URL in the browser: `http://localhost:5173`
+- Default admin account:
+  - Email: `admin@ayeh.media`
+  - Password: `admin123`
+- Default scholar account:
+  - Email: `shomali@ayeh.media`
+  - Password: `scholar123`
 
-## معماری سامانه (Architecture & Rendering Patterns)
+## Architecture & Rendering Patterns
 
-- **Package Manager**: `pnpm` با ساختار hoisted بهینه‌شده.
-- **Frontend**: Next.js 15 (App Router), React 19, Tailwind CSS, Radix UI, Lucide Icons, Socket.io-client.
-  - **SSG (تولید استاتیک زمان بیلد)**: آیات منتخب، فهرست موضوعات، فهرست قرآن.
-  - **ISR (بازسازی افزایشی پس‌زمینه)**: صفحات اساتید (`revalidate: 1h`)، مجموعه‌ها (`revalidate: 30m`)، آیات (`revalidate: 1d`).
-  - **SSR (رندر سمت سرور پویا)**: صفحه اصلی (خانه)، فید جامعه و پست‌های زنده.
-  - **CSR (رندر سمت کلاینت)**: پخش زنده و وب‌آرتی‌سی، استودیو کارت، دستیار هوش مصنوعی، پنل مدیریت، احراز هویت.
-- **Backend**: Node.js, Express, Socket.io (WebRTC signaling & presence), Multer.
-- **Database & ORM**: SQLite (`dev.db`) با Prisma ORM.
-- **AI Integration**: پشتیبانی از OpenAI، Google Gemini یا حالت هوشمند آفلاین.
-# ayeh-media-plus
+- **Package Manager:** `pnpm` with an optimized hoisted layout.
+- **Frontend:** Next.js 15 (App Router), React 19, Tailwind CSS, Radix UI, Lucide Icons, Socket.io-client.
+  - **SSG (build-time static generation):** selected verses, topics list, Qur'an index.
+  - **ISR (background incremental regeneration):** scholar pages (`revalidate: 1h`), collections (`revalidate: 30m`), verses (`revalidate: 1d`).
+  - **SSR (dynamic server rendering):** homepage, community feed and live posts.
+  - **CSR (client-side rendering):** live streaming & WebRTC, card studio, AI assistant, admin panel, authentication.
+- **Backend:** Node.js, Express, Socket.io (WebRTC signaling & presence), Multer.
+- **Database & ORM:** SQLite (`dev.db`) with Prisma ORM.
+- **AI Integration:** support for OpenAI, Google Gemini, or a smart offline mode.
